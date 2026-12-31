@@ -1,0 +1,26 @@
+name: make-tag
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "tag to create"
+        required: true
+        default: "v1.7.1"
+
+permissions:
+  contents: write
+
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Create and push tag
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git tag "${{ inputs.tag }}"
+          git push origin "${{ inputs.tag }}"
