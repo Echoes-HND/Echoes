@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 宣纸米白：启动页与图标底色 -->
+    <color name="splash_background">#F5F1E7</color>
+    <color name="icon_background">#F3EDE0</color>
+    <color name="seal_red">#A63A2E</color>
+</resources>

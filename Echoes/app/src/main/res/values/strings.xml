@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">余音</string>
+    <string name="app_name_en">Echoes</string>
+
+    <!-- 启动页 -->
+    <string name="splash_name">余音</string>
+    <string name="splash_tagline_day">曲终人不散，余音绕梁间。</string>
+    <string name="splash_tagline_night">夜深曲未尽，余音正当时。</string>
+    <string name="splash_subtitle">The song ends. The echo lingers.</string>
+    <string name="splash_seal">绕梁</string>
+
+    <!-- 界面微文案 -->
+    <string name="empty_library">曲库尚空，拾几支曲子回来吧。</string>
+    <string name="now_playing">此刻绕梁</string>
+    <string name="repeat_one_poem">一弹再三叹</string>
+    <string name="scan_done">新曲入库，共拾得 %1$d 支。</string>
+</resources>

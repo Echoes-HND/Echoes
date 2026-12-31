@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_icon_ink"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_icon_ink"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Echoes">
+
+        <!-- 真正的启动器入口在下面三个 alias 上，MainActivity 本身不带 LAUNCHER，
+             这样桌面上永远只有一个「余音」图标，换图标就是启停其中一个 alias。 -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.Echoes"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity-alias
+            android:name=".IconInk"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_icon_ink"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_icon_ink"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".IconArc"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_icon_arc"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_icon_arc"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".IconYuyin"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_icon_yuyin"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_icon_yuyin"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <service
+            android:name=".playback.PlaybackService"
+            android:exported="true"
+            android:foregroundServiceType="mediaPlayback">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService" />
+            </intent-filter>
+        </service>
+
+    </application>
+
+</manifest>

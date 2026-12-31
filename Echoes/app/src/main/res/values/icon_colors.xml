@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 三套图标的底色，取自原图四角，保证外圈与图心无缝 -->
+    <color name="icon_ink_bg">#131312</color>
+    <color name="icon_arc_bg">#FAF7ED</color>
+    <color name="icon_yuyin_bg">#FCF9EE</color>
+</resources>

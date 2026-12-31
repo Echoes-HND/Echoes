@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 夜深：暗色启动页 -->
+    <color name="splash_background">#12110F</color>
+    <color name="icon_background">#F3EDE0</color>
+    <color name="seal_red">#A63A2E</color>
+</resources>
